@@ -1,4 +1,17 @@
-# Junyoung Park
+<h1 align="center">Junyoung Park</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=2F80ED&center=true&vCenter=true&width=720&lines=LLM+Safety+%7C+RAG+%7C+Domain+Adaptation;Korean+Financial-Security+QA;Reproducible+AI+Research+and+Engineering" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-LLM%20Safety-2F80ED?style=flat-square" alt="LLM Safety" />
+  <img src="https://img.shields.io/badge/Focus-RAG-27AE60?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Focus-QLoRA-9B51E0?style=flat-square" alt="QLoRA" />
+  <img src="https://img.shields.io/badge/Domain-Financial%20Security-F2994A?style=flat-square" alt="Financial Security" />
+</p>
 
 I build and study LLM systems for safety, retrieval, and domain adaptation.
 
@@ -28,6 +41,13 @@ My current work focuses on Korean financial-security QA, retrieval-augmented gen
 - I prefer reproducible workflows over one-off results.
 - I keep model weights, private datasets, generated artifacts, and credentials out of public repositories.
 - I document assumptions around data sources, evaluation, and compute constraints.
+
+## GitHub Snapshot
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=2betforyou&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2betforyou&layout=compact&theme=transparent&hide_border=true&hide=html,css,scss" alt="Top languages" />
+</p>
 
 ## Links
 
